@@ -15,6 +15,10 @@ module "eks" {
       before_compute = true
     }
     metrics-server = {}
+    aws-ebs-csi-driver = {
+      most_recent = true
+    }
+
   }
 
   # Optional
